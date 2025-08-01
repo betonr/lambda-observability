@@ -1,0 +1,37 @@
+# Diretórios comuns
+*.log
+*.tmp
+*.out
+
+# Go build
+main
+*.exe
+*.test
+*.mod
+*.sum
+vendor/
+
+# Binaries
+*.zip
+
+# IDEs e editores
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*.tfplan
+*.tfvars
+*.backup
+
+# Arquivos de credenciais (se houver)
+*.pem
+*.key
+*.env

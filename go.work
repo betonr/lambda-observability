@@ -1,0 +1,4 @@
+go 1.21.13
+
+use ./app-order
+use ./app-payment
